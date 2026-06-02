@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Andrzej
 
-<!--
-**andrzejkaszkiewicz/andrzejkaszkiewicz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SEO professional since 2007.
 
-Here are some ideas to get you started:
+I'm currently building GetSEOLoss, a tool that helps eCommerce stores estimate missed revenue opportunities caused by SEO gaps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Project
+
+* GetSEOLoss — https://getseoloss.com
+
+## Areas of Interest
+
+* SEO
+* Technical SEO
+* AI Search
+* eCommerce
+* Product Building
+
+## Connect
+
+* Website: https://getseoloss.com
+* LinkedIn: https://www.linkedin.com/in/andrzej-kaszkiewicz/
